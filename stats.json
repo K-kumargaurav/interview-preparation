@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T16:40:04.410Z",
+  "problems": {
+    "two-sum": {
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "url": "https://takeuforward.org/practice/dsa/two-sum",
+      "problemId": "37",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Basic",
+      "companies": [
+        "Accenture",
+        "Adobe",
+        "Airbnb",
+        "Amazon",
+        "American Express",
+        "Apple",
+        "Atlassian",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Capital One",
+        "Cisco",
+        "Citadel",
+        "Coforge",
+        "Cognizant",
+        "D. E. Shaw",
+        "Databricks",
+        "DoorDash",
+        "EBay",
+        "Flipkart"
+      ],
+      "firstSolved": "2026-12-19",
+      "lastSolved": "2026-12-19",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "yellow",
+      "notes": {
+        "approach": "",
+        "time": "O(n)",
+        "space": "O(n)"
+      },
+      "submissions": [
+        {
+          "id": "2134327908621791232",
+          "date": "2026-12-19",
+          "language": "cpp",
+          "time": "0.063",
+          "memory": "214.11 KiB",
+          "passed": 112,
+          "total": 112,
+          "attempts": 2,
+          "minutesSpent": 1
+        }
+      ]
+    }
+  }
+}
