@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:23:51.354Z",
+  "updatedAt": "2026-12-21T08:59:33.447Z",
   "problems": {
     "two-sum": {
       "slug": "two-sum",
@@ -109,6 +109,61 @@
           "total": 170,
           "attempts": 1,
           "minutesSpent": 0
+        }
+      ]
+    },
+    "largest-odd-number-in-a-string": {
+      "slug": "largest-odd-number-in-a-string",
+      "title": "Largest Odd Number in a String",
+      "url": "https://takeuforward.org/practice/dsa/largest-odd-number-in-a-string",
+      "problemId": "394",
+      "topic": "Strings (Basic and Medium)",
+      "section": "Basic Strings",
+      "level": "Core",
+      "companies": [
+        "Accenture",
+        "Adobe",
+        "Airbnb",
+        "Amazon",
+        "Apple",
+        "Atlassian",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Cisco",
+        "Coforge",
+        "Cognizant",
+        "DoorDash",
+        "EBay",
+        "Goldman Sachs",
+        "Google",
+        "Hexaware Technologies",
+        "IBM",
+        "Intuit",
+        "JPMorgan Chase"
+      ],
+      "firstSolved": "2026-12-21",
+      "lastSolved": "2026-12-21",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "green",
+      "notes": {
+        "approach": "Find the last odd digit → skip leading zeros → extract the substring",
+        "time": "O(n)",
+        "space": "O(n)"
+      },
+      "submissions": [
+        {
+          "id": "2134936793212694528",
+          "date": "2026-12-21",
+          "language": "cpp",
+          "time": "0.006",
+          "memory": "198.04 KiB",
+          "passed": 184,
+          "total": 184,
+          "attempts": 1,
+          "minutesSpent": 30
         }
       ]
     }
